@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "gmail-mcp"
+version = "0.1.0"
+description = "MCP server for Gmail using IMAP/SMTP"
+authors = []
+packages = [{include = "src"}]
+
+[tool.poetry.scripts]
+gmail-mcp = "src.server:main"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+mcp = "^1.0.0"
+python-dotenv = "^1.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
